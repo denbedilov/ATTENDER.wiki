@@ -17,19 +17,20 @@ Coding Conventions
 -----------------------------
 
 ### * Variable and function names *
-   You can select one of the two following styles names of variables, and functions:*same paragraph*
-   1. lowercase and uppercase letter at the beginning of each word that is not first.*same paragraph*
-          int funcName (int num) *same paragraph*
-          {*same paragraph*
-               numVar = 0;*same paragraph*
-               return numVar + num;*same paragraph*
-          }*separate paragraph*
-    2. The only lowercase letters, and the underscore character to separate words.*same paragraph*
-         int func_name (int num) *same paragraph*
-         {*same paragraph*
-              num_var = 0;*same paragraph*
-              return num_var + num;*same paragraph*
-         }*same paragraph*
+   You can select one of the two following styles names of variables, and functions:
+   1. lowercase and uppercase letter at the beginning of each word that is not first.
+          int funcName (int num)
+          {
+               numVar = 0;
+               return numVar + num;
+          }
+
+    2. The only lowercase letters, and the underscore character to separate words.
+         int func_name (int num)
+         {
+              num_var = 0;
+              return num_var + num;
+         }
 
 
 ### * Macros, consts, enum *
