@@ -1,9 +1,9 @@
 Welcome to the ATTENDER wiki!
 
-Team members:
-Olesya Shapira
-Rita Markovich
-Itamar Sharify 
-Shay Pe'er
-Denys Bedilov
+Team member's:
+1. Olesya Shapira
+2. Rita Markovich
+3. Itamar Sharify 
+4. Shay Pe'er
+5. Denys Bedilov
  
