@@ -6,4 +6,7 @@ Team member's:
 * Itamar Sharify 
 * Shay Pe'er
 * Denys Bedilov
+
+Our custumer:
+Tair Pe'er.  
  
