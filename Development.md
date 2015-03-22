@@ -18,14 +18,14 @@ Coding Conventions
 
 ### * Variable and function names *
    You can select one of the two following styles names of variables, and functions:
-   1. lowercase and uppercase letter at the beginning of each word that is not first.<br />
+######1. lowercase and uppercase letter at the beginning of each word that is not first.<br />
           int funcName (int num)<br />
           {<br />
                numVar = 0;<br />
                return numVar + num;<br />
           }<br />
-<br />
-    2. The only lowercase letters, and the underscore character to separate words.<br />
+           <br />
+######2. The only lowercase letters, and the underscore character to separate words.<br />
          int func_name (int num)<br />
          {<br />
               num_var = 0;<br />
