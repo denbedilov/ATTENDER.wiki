@@ -26,11 +26,11 @@ Coding Conventions
           }
 
 ######2. The only lowercase letters, and the underscore character to separate words.
-         int func_name (int num)
-         {
-              num_var = 0;
-              return num_var + num;
-         }
+          int func_name (int num)
+          {
+               num_var = 0;
+               return num_var + num;
+          }
 
 
 ### * Macros, consts, enum *
