@@ -34,7 +34,8 @@ Coding Conventions
 
 
 ### * Macros, consts, enum *
-   Large and underscore between words:  MAX_SIZE 55
-
+######Large and underscore between words:
+          MAX_SIZE 55
+          
 ### * Indexes *
    Will be k, j, i
