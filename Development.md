@@ -16,7 +16,7 @@ The code-sharing will be using git / github
 Coding Conventions
 -----------------------------
 
-## * Variable and function names *
+### * Variable and function names *
    You can select one of the two following styles names of variables, and functions:
    1. lowercase and uppercase letter at the beginning of each word that is not first.
           int funcName (int num) 
@@ -32,8 +32,8 @@ Coding Conventions
          }
 
 
-## * Macros, consts, enum *
+### * Macros, consts, enum *
    Large and underscore between words:  MAX_SIZE 55
 
-## * Indexes *
+### * Indexes *
    Will be k, j, i
