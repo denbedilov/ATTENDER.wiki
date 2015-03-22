@@ -24,13 +24,13 @@ Coding Conventions
                numVar = 0;<br />
                return numVar + num;<br />
           }<br />
-
-    2. The only lowercase letters, and the underscore character to separate words.
-         int func_name (int num)
-         {
-              num_var = 0;
-              return num_var + num;
-         }
+<br />
+    2. The only lowercase letters, and the underscore character to separate words.<br />
+         int func_name (int num)<br />
+         {<br />
+              num_var = 0;<br />
+              return num_var + num;<br />
+         }<br />
 
 
 ### * Macros, consts, enum *
