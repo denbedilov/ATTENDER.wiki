@@ -33,8 +33,8 @@ Building an Android app isnt an easy job, let alone syncing it with our own serv
 Thus, we eventually will have to face the following risks:
 
 Failures possible on Server Side:
-    1. Failure at pulling data from other websites
-    2. Build a well established Database.
+1. Failure at pulling data from other websites
+2. Build a well established Database.
 
 Failures possible on App Side:
     1. Build a well working Android app.
