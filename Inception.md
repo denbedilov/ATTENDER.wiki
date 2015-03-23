@@ -22,12 +22,12 @@ Know people and entrepreneurs in your field of knowledge or expertise.
 * Server Side Database:
 The server will search for you and pull events from other sources.
 
-Attender is a mobile platform which make networking more reachable and easy, simply by making the hard work of finding the meetings and events for the client. Which leaves the client only to attend.
+Attender is a mobile platform which makes networking more reachable and easy, simply by making the hard work of finding the meetings and events for the client- Which leaves the client only to attend.
 This is a simple Server-Client mobile app that pulls the info from our server and sends it to the phone.
-The app designed to help the user finding the event and connecting to the attendees in ease.
+The app is designed to help the user find the event and connect to the attendees in ease.
 
 ## Work Stages
-Each engineer will get a specific missions, and using [Srcum](http://en.wikipedia.org/wiki/Scrum_%28software_development%29) work method, which will encourage him/her to learn fast and do the job to its best.
+Each engineer will get specific missions, and use [Srcum](http://en.wikipedia.org/wiki/Scrum_%28software_development%29) work method, which will encourage him/her to learn fast and do the job to its best.
 First we will focus on building the Database by pulling info from different websites.
 Second we will build an android app and sync it with the server.
 Finally we will work to create a beautiful yet easy UI to give the user the best UX possible.
