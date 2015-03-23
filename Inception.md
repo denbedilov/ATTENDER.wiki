@@ -29,7 +29,7 @@ This is a simple Server-Client mobile app that pulls the info from our server an
 The app designed to help the user finding the event and connecting to the attendees in ease.
 
 ## Work Stages
-Each engineer will get a specific missions, and using Srcum work method, which will encourage him/her to learn fast and do the job to its best.
+Each engineer will get a specific missions, and using [Srcum](http://en.wikipedia.org/wiki/Scrum_%28software_development%29) work method, which will encourage him/her to learn fast and do the job to its best.
 First we will focus on building the Database by pulling info from different websites.
 Second we will build an android app and sync it with the server.
 Finally we will work to create a beautiful yet easy UI to give the user the best UX possible.
