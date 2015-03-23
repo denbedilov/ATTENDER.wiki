@@ -1,4 +1,4 @@
-Welcome to the ATTENDER wiki!
+Welcome to the Attender wiki!
 
 <p><h2>Team Members</p></h2>
 * Olesya Shapira
