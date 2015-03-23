@@ -3,8 +3,10 @@ Dividing duties between team members, with once a week meetings for checking sta
  WhatsApp chatting about all the little troubles in the middle. and also Gitter chatting with teachers about troubles that couldn't be solved by all team members- if needed. 
 
 ## Development method
-Developing on Java SDK for android OS
-* [see more here](https://github.com/denbedilov/ATTENDER/wiki/Development)
+The Development will be based on two environments;
+* Android Environment - using Java SDK for Android 
+[see more here](https://github.com/denbedilov/ATTENDER/wiki/Development)
+* Web Server Environment - using Python and various websites API's
 
 ## Properties
 This platform is designed to make business networking easier and simpler.
@@ -34,13 +36,13 @@ Building an Android app isn't an easy job, let alone syncing it with our own ser
 Thus, we eventually will have to face the following risks:
 
 Failures possible on Server Side:
-1. Failure at pulling data from other websites
-2. Build a well established Database.
+* Failure at pulling data from other websites
+* Build a well established Database.
 
 Failures possible on App Side:
-    1. Build a well working Android app.
-    2. Sync mobile with the server correctly.
-    3. Problem publishing the app to the store
+    * Build a well working Android app.
+    * Sync mobile with the server correctly.
+    * Problem publishing the app to the store
 
 We will have to learn the following skills to finish this project:
 * Android App building
