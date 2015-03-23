@@ -15,5 +15,5 @@ The code-sharing will be using git / github
 
 Coding Conventions
 -----------------------------
-Java code [conventions] (http://www.oracle.com/technetwork/java/codeconvtoc-136057.html)
+[Java code conventions] (http://www.oracle.com/technetwork/java/codeconvtoc-136057.html)
 <P> </p> Using [checkstyle] (http://checkstyle.sourceforge.net) 
