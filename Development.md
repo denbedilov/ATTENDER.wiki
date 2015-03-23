@@ -1,8 +1,8 @@
 Building product
 -------------------
 The product will be built in JAVA.
-Product development environment is Eclipse for Android (SDK)
-http://developer.android.com/sdk/installing/installing-adt.html
+Product development environment is Eclipse for Android ([SDK]
+(http://developer.android.com/sdk/installing/installing-adt.html))
 
 Product distribution
 --------------
