@@ -24,5 +24,5 @@ attendermobile@gmail.com
 * Gitter (github chat)
 * WhatsApp
 * CellPhones
-  
+* Weekly scrum meetings
  
