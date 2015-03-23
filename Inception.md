@@ -3,7 +3,7 @@ Dividing of duties, with once a week meetings and checking stage of a work, and 
 
 ## Development method
 Developing on Jawa SDK for android OS
-[see more here](https://github.com/denbedilov/ATTENDER/wiki/Development)
+* [see more here](https://github.com/denbedilov/ATTENDER/wiki/Development)
 
 ## Properties
 
