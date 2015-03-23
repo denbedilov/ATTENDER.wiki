@@ -6,7 +6,7 @@ Gitter group chat with the lecturers about troubles that couldn't be solved by a
 ## [Development method](https://github.com/denbedilov/ATTENDER/wiki/Development)
 The Development will be based on two environments;
 * Android Environment - using [Java SDK for Android](http://developer.android.com/sdk/index.html) 
-* Web Server Environment - using Python and various websites API's ([example])(https://developers.facebook.com/)
+* Web Server Environment - using Python and various websites API's ([Facebook API](https://developers.facebook.com/))
 
 [see more here](https://github.com/denbedilov/ATTENDER/wiki/Development)
 
