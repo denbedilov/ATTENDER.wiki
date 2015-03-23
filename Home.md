@@ -1,5 +1,19 @@
-Welcome to the ATTENDER wiki!
-Please visit our pages for more information: 
+![ATTENDER logo] (http://upng.co.il/uploads/c084432472f865031d251430cb09504c.png)
+
+<b>About</b><br>
+</p>
+ATTENDER  is a mobile platform which achieves to make networking more reachable and easy, simply by taking on the hard work of finding the meetings and events for the client-by his interests- Which leaves him only to attend. 
+</p>
+
+# CHAT
+
+[chat](https://gitter.im/denbedilov/ATTENDER?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
+# Documentation
+######[document](https://www.dropbox.com/s/9ixz4wwwpg6ccfv/Attender.docx?dl=0)
+######[presentation](http://app.emaze.com/@AOTQROTW/attender#1)
+
+# Please visit our pages for more information: 
 - [Our Team](https://github.com/denbedilov/ATTENDER/wiki/TEAM)
 - [Development](https://github.com/denbedilov/ATTENDER/wiki/Development)
 - [Inception](https://github.com/denbedilov/ATTENDER/wiki/Inception)
