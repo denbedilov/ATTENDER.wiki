@@ -8,8 +8,6 @@ The Development will be based on two environments;
 * Android Environment - using [Java SDK for Android](http://developer.android.com/sdk/index.html) 
 * Web Server Environment - using Python and various websites API's ([Facebook API](https://developers.facebook.com/))
 
-[see more here](https://github.com/denbedilov/ATTENDER/wiki/Development)
-
 ## Properties
 This platform is designed to make business networking easier and simpler.
 Simply by following these guidelines and properties:
