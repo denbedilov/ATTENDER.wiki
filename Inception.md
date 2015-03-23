@@ -3,11 +3,12 @@ Dividing duties between team members, with weekly meetings for a progress report
 Daily group chatting in WhatsApp mobile app to help each other with problems
 Gitter group chat with the lecturers about troubles that couldn't be solved by all team members- if needed. 
 
-## Development method
+## [Development method](https://github.com/denbedilov/ATTENDER/wiki/Development)
 The Development will be based on two environments;
 * Android Environment - using Java SDK for Android 
-[see more here](https://github.com/denbedilov/ATTENDER/wiki/Development)
 * Web Server Environment - using Python and various websites API's
+
+[see more here](https://github.com/denbedilov/ATTENDER/wiki/Development)
 
 ## Properties
 This platform is designed to make business networking easier and simpler.
