@@ -7,13 +7,15 @@ Welcome to the Attender wiki!
 * Shay Pe'er
 * Denys Bedilov
 
-<p><h2>Customer:</p></h2>
+<p><h2>Customers</p></h2>
 Tair Pe'er owns a small business for baby clothes. She often goes to social meeting to discuss relevant issues.  The application will be very useful for her in the matter of business networking. For example, in one of the  events she attends she meets a supplier, in case she wasn't able to switch details(telephone number etc.) she can  easily locate him through the Attender application.
 
-<p><h2>Groups of Interest:</p></h2>
+<p><h2>Groups of Interest</p></h2>
 Groups of entrepreneurs who are interested in this platform: 
 * [Made in JLM](http://madeinjlm.org/) - the biggest Hi-Tech group in Jerusalem
 * Cyber JLM - the Jerusalem cyber meetup (founded by Shlomi Oberman, [meetup](http://www.meetup.com/CyberJLM/)) 
+
+
 <p><h2> Team Values</p></h2>
 * Quality: Each and everyone of us expects from their team mate to do their best, to achieve excellent result.
 * Learning: Were not only interested in finishing the job, but also to acquire knowledge, as much as possible .
