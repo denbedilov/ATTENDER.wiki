@@ -1,6 +1,7 @@
 ## Planned work process
-Dividing duties between team members, with once a week meetings for checking stage of work.
- WhatsApp chatting about all the little troubles in the middle. and also Gitter chatting with teachers about troubles that couldn't be solved by all team members- if needed. 
+Dividing duties between team members, with weekly meetings for a progress report.
+Daily group chatting in WhatsApp mobile app to help each other with problems
+Gitter group chat with the lecturers about troubles that couldn't be solved by all team members- if needed. 
 
 ## Development method
 The Development will be based on two environments;
@@ -25,8 +26,9 @@ The server will search for you and pull events from other sources.
 Attender is a mobile platform which make networking more reachable and easy, simply by making the hard work of finding the meetings and events for the client. Which leaves the client only to attend.
 This is a simple Server-Client mobile app that pulls the info from our server and sends it to the phone.
 The app designed to help the user finding the event and connecting to the attendees in ease.
+
 ## Work Stages
-Each engineer will get a specific missions, and using ___ work method, will be eager to learn fast and do the job to its best.
+Each engineer will get a specific missions, and using Srcum work method, which will encourage him/her to learn fast and do the job to its best.
 First we will focus on building the Database by pulling info from different websites.
 Second we will build an android app and sync it with the server.
 Finally we will work to create a beautiful yet easy UI to give the user the best UX possible.
