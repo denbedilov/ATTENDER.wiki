@@ -13,6 +13,7 @@ Tair Pe'er owns a small business for baby clothes. She often goes to social meet
 <p><h2>Groups of Interest</p></h2>
 Groups of entrepreneurs who are interested in this platform: 
 * [Made in JLM](http://madeinjlm.org/) - the biggest Hi-Tech group in Jerusalem
+Made in JLM has shown a great interest in the project and are willing to promote it to a bright future
 * Cyber JLM - the Jerusalem cyber meetup (founded by Shlomi Oberman, [meetup](http://www.meetup.com/CyberJLM/)) 
 
 
