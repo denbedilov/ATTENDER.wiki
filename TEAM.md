@@ -25,7 +25,7 @@ Made in JLM has shown a great interest in the project and are willing to promote
 * Risk Taking: We are taking a big project that can be developed in many diverse aspects. We aim to take it as far as possible.
 
 <p><h2> Contact Us: </p></h2>
-[Mail](attendermobile@gmail.com)
+Mail - attendermobile@gmail.com
 
 <p><h2> Inside communication: </p></h2>
 * Gitter (github chat)
