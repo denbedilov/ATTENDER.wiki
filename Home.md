@@ -8,7 +8,7 @@ This project is conducted under [SE Course](https://github.com/jce-il/se-class/w
 </p>
 
 # CHAT
-
+We are using Gitter to openly communicate,
 [chat](https://gitter.im/denbedilov/ATTENDER?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 # Documentation
