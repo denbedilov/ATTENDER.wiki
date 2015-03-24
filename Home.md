@@ -3,6 +3,7 @@
 <b>About</b><br>
 </p>
 ATTENDER  is a mobile platform which achieves to make networking more reachable and easy, simply by taking on the hard work of finding the meetings and events for the client-by his interests- Which leaves him only to attend. 
+
 This project is conducted under [SE Course](https://github.com/jce-il/se-class/wiki) in [Azrielli College of Engineering](http://www.jce.ac.il)
 </p>
 
