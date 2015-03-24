@@ -7,6 +7,7 @@ Product development environment is Eclipse for Android ([SDK]
 Product distribution
 --------------
 The product will be distributed through google app engine.
+
 The Attender app will be distributed in the [Google Play Store](https://play.google.com), addressing to wider audience.
 
 Code sharing
