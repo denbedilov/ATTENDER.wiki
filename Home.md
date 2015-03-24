@@ -12,8 +12,8 @@ We are using Gitter to openly communicate,
 [chat](https://gitter.im/denbedilov/ATTENDER?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 # Documentation
-######[document](https://www.dropbox.com/s/9ixz4wwwpg6ccfv/Attender.docx?dl=0)
-######[presentation](http://app.emaze.com/@AOTQROTW/attender#1)
+######[Document](https://www.dropbox.com/s/9ixz4wwwpg6ccfv/Attender.docx?dl=0)
+######[Presentation](http://app.emaze.com/@AOTQROTW/attender#1)
 
 # Please visit our pages for more information: 
 - [Our Team](https://github.com/denbedilov/ATTENDER/wiki/TEAM)
