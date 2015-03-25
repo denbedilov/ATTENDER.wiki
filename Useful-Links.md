@@ -7,7 +7,7 @@
 
 >The headline will surrounded with '[]' following the link in '()'
 
->After the linked headline the member will give a short explanation of the use to the project, and will sign with his name in a new line.
+>After the linked headline the member will give a short explanation of the use to the project, and will sign with his name inside '()' .
 
 >Do not forget to leave an Edit message!
 
