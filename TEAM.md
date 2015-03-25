@@ -4,7 +4,7 @@ Welcome to the Attender wiki!
 * Olesya Shapira
 * Rita Markovich
 * Itamar Sharify 
-* Shay Pe'er
+* Shai Pe'er
 * Denys Bedilov
 
 <p><h2>Customers</p></h2>
