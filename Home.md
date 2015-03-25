@@ -19,3 +19,4 @@ We are using Gitter to openly communicate,
 - [Development](https://github.com/denbedilov/ATTENDER/wiki/Development)
 - [Inception](https://github.com/denbedilov/ATTENDER/wiki/Inception)
 - [User Manual](https://github.com/denbedilov/ATTENDER/wiki/User-Manual)
+- [Scrum](https://github.com/denbedilov/ATTENDER/wiki/SCRUM)
