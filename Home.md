@@ -13,6 +13,7 @@ We are using Gitter to openly communicate,
 # Documentation
 ######[Document](https://www.dropbox.com/s/9ixz4wwwpg6ccfv/Attender.docx?dl=0)
 ######[Presentation](http://app.emaze.com/@AOTQROTW/attender#1)
+######[SRS](https://docs.google.com/document/d/1JqcVqmay9Mws6uiqrx_Dh_1-JtBcML_C48R3gCQWLXk/edit?usp=sharing)
 
 # Please visit our pages for more information: 
 - [Our Team](https://github.com/denbedilov/ATTENDER/wiki/TEAM)
