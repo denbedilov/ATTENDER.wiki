@@ -15,10 +15,10 @@ We are using Gitter to openly communicate,
 ######[Presentation](http://app.emaze.com/@AOTQROTW/attender#1)
 ######[SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit?usp=sharing)
 #####Presentors in the SRS review:
-######1. Itamar Sharify - UI and prototype
-######2. Shai Pe'er     - user stories
-######3. Olesya Shapira - Use cases and UML diagram
-######4. Rita Markovich - Review summery
+* Itamar Sharify - UI and prototype
+* Shai Pe'er     - user stories
+* Olesya Shapira - Use cases and UML diagram
+* Rita Markovich - Review summery
 # Please visit our pages for more information: 
 - [Our Team](https://github.com/denbedilov/ATTENDER/wiki/TEAM)
 - [Development](https://github.com/denbedilov/ATTENDER/wiki/Development)
