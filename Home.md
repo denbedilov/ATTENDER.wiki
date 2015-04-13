@@ -19,6 +19,9 @@ We are using Gitter to openly communicate,
 * Shai Pe'er     - user stories
 * Olesya Shapira - Use cases and UML diagram
 * Rita Markovich - Review summery
+
+
+
 # Please visit our pages for more information: 
 - [Our Team](https://github.com/denbedilov/ATTENDER/wiki/TEAM)
 - [Development](https://github.com/denbedilov/ATTENDER/wiki/Development)
