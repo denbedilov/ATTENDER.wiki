@@ -15,10 +15,10 @@ We are using Gitter to openly communicate,
 ######[Presentation](http://app.emaze.com/@AOTQROTW/attender#1)
 ######[SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit?usp=sharing)
 #####Presentors in the SRS review:
-* Itamar Sharify - UI and prototype
-* Shai Pe'er     - user stories
-* Olesya Shapira - Use cases and UML diagram
-* Rita Markovich - Review summery
+* Itamar Sharify - UI and Prototype
+* Shai Pe'er     - User Stories
+* Olesya Shapira - Use Cases and UML Diagram
+* Rita Markovich - Review Summery
 
 
 
