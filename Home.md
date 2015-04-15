@@ -13,7 +13,7 @@ We are using Gitter to openly communicate,
 # Documentation
 ######[Document](https://www.dropbox.com/s/9ixz4wwwpg6ccfv/Attender.docx?dl=0)
 ######[Presentation](http://app.emaze.com/@AOTQROTW/attender#1)
-######[SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit)
+######[SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit?usp=sharing)
 #####Presentors in the SRS review:
 * **Itamar Sharify**- UI and Prototype
 * **Shai Pe'er**    - User Stories
