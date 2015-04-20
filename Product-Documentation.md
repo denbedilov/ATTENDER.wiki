@@ -11,14 +11,16 @@
 * "Guest"
 
 ### Home Page
-Month Calendar
+Month Calendar widget
 
-Events list
+Events list view
 
-button "Add Event" ("Search Event")
+"Add Event" ("Search Event") button 
 
 ### Search Page
-search for another events
+Search for another events
+City, Time , Type drop lists
+results list view
 
 # History
 ||||
