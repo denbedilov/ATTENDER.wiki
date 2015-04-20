@@ -21,6 +21,7 @@ Events list view
 Search for another events by:
 
 City, Time , Type drop lists
+
 results list view
 
 # History
