@@ -18,7 +18,8 @@ Events list view
 "Add Event" ("Search Event") button 
 
 ### Search Page
-Search for another events
+Search for another events by:
+
 City, Time , Type drop lists
 results list view
 
