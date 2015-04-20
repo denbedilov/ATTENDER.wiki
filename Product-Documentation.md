@@ -12,7 +12,9 @@
 
 ### Home Page
 Month Calendar
+
 Events list
+
 button "Add Event" ("Search Event")
 
 ### Search Page
