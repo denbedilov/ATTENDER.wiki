@@ -1,33 +1,24 @@
 ### Start Page
-שלושה כפתורים:
-* Login
-* Register
-* Guest
+4 text boxes:
+* e-mail
+* User
+* Password
+* Confirm password
 
-### Login
-שתי שדות:
-* שם משתמש
-* סיסמה
-
-שלושה כפתורים:
-* Login
-* Login with Facebook
-* Login with Google+
-
-### Register
-register form
+3 buttons:
+* "Confirm"
+* "Login with Facebook"
+* "Guest"
 
 ### Home Page
-רשימת אירועים
-
-(צאט|יותר פרטים|תיאור אירוע)
-
-כפתור הוספת אירוע
+Month Calendar
+Events list
+button "Add Event" ("Search Event")
 
 ### Search Page
-חיפוש אירועים
+search for another events
 
 # History
-|גירסה|מה מומש|הערות|
-|---|---------------------|---------|
+||||
+|---|---|---|
 ||||
