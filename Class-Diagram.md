@@ -1,4 +1,3 @@
-#Class Diagram
 
 ###Application
 ![Application](http://upng.co.il/uploads/dfcd1ed4efce36d7458199651b2c633d.png)
