@@ -3,3 +3,5 @@
 
 ####Sequence Diagram
 ![Sequence Diagram](http://upng.co.il/uploads/fdbc0fe24dd37f5a09e979b5956ec5e7.png)
+
+Diagrams Explanations and Arguments is located in the [SDS Document](https://docs.google.com/document/d/19obyqOEDdvCUxkuxdN7V9fozt9BpKwmcDeCMdvN_Yhk/edit?usp=sharing)
