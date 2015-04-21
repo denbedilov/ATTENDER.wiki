@@ -19,3 +19,11 @@ Coding Conventions
 -----------------------------
 [Java code conventions] (http://www.oracle.com/technetwork/java/codeconvtoc-136057.html)
 <P> </p> Using [checkstyle] (http://checkstyle.sourceforge.net) 
+
+1. Capabilities & Risks 
+
+|  -  | Capabilities  | Description           | Risks |
+| --- | ------------- | ----------------------| ----- |
+
+|**Risk**|*Effect Level**|**Propability**|**Avoidance Steps**|
+||||
