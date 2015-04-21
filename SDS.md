@@ -1,5 +1,7 @@
+# Software Design Specification
+
 ####Design Main Goals:
-* **GAE Based Server** -   As we lack of knowledge in server building, we'll start with building GAE server 
+* **GAE Based Server** - # As we lack of knowledge in server building, we'll start with building GAE server 
 * **Data Base** - The Db is a very important feature of our product, so we'll work on it after the server is up and running
 * **Application** - Build a simple application to show a  pre-installed data
 * **Facebook Connect** - We will learn to use Facebook connection and interface
