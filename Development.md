@@ -25,5 +25,19 @@ Coding Conventions
 |  -  | Capabilities  | Description           | Risks |
 | --- | ------------- | ----------------------| ----- |
 
-| **Risk** | **Effect Level** | **Propability** | **Avoidance Steps** |
-| --- | --- | --- | --- |
+| **Risk** | **Effect Level** | **Propability** | **Avoidance Steps** | ** Realization of Risk ** |
+| failure of pulling information from relevant sites | --- | --- | A. Every attraction a series of consecutive tests will be performed in order to identify potential problems that may have caused this.
+ Possible cause:
+ •
+  Connection failure
+ •
+ Query problems
+ •
+ Improper information
+B.Matching requested information from foreign sites to the server database | A.
+Fault detection.
+B.Identification of the design stage that caused the fault.
+C.Re-design of current stage, with reference to the effect of the change on other stages.
+D.Code adjustment for the design change.
+ 
+ 
