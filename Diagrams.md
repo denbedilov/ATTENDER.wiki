@@ -1,4 +1,5 @@
+####Deployment Diagram
+![Deployment Diagram](http://upng.co.il/uploads/5bef86f7cda48f5f4fe4d26d07b67d4a.jpg)
 
-* [Deployment Diagram](https://drive.google.com/file/d/0B9dQmzxyVRURMEZ2aWk1ZVE4a00/view?usp=sharing)
-
-* [Sequence Diagram](https://drive.google.com/file/d/0B9dQmzxyVRURQnNMS0pKbWJ3RzA/view?usp=sharing)
+####Sequence Diagram
+![Sequence Diagram](http://upng.co.il/uploads/fdbc0fe24dd37f5a09e979b5956ec5e7.png)
