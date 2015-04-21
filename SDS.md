@@ -18,6 +18,15 @@
 * **Event Search** - a Key feature in the product ,based on last featured
 * **Chat With Attendees** - To maintain the chat and open chat rooms
 
+####Diagrams
+######[[Class Diagram|https://github.com/denbedilov/ATTENDER/wiki/Class-Diagram]]
+
+#####[[Deployment Diagram|https://github.com/denbedilov/ATTENDER/wiki/Deployment-Diagram]]
+
+#####[[Database Diagram|https://github.com/denbedilov/ATTENDER/wiki/Database-Diagram]]
+
+#####[[Sequence Diagram|https://github.com/denbedilov/ATTENDER/wiki/Sequence-Diagram]]
+
 
 ####Document
 **For More Info:** [SDS DOC](https://docs.google.com/document/d/19obyqOEDdvCUxkuxdN7V9fozt9BpKwmcDeCMdvN_Yhk/edit?usp=sharing) 
