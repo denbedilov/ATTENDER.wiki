@@ -46,11 +46,11 @@ In this screen you can attend to the event, see a list of friends coming, and op
 ##Notice
 This app require registration by email or with Facebook!
 
-Every question will be answered in Our Mail: <Attendermobile@gmail.com>
+Every question will be answered in Our Mail: <attendermobile@gmail.com>
 
 **This App Isnt Released Yet!**
 
-#Bug Report (AKA:"Oh No! Its a BUG!")
+##Bug Report (AKA:"Oh No! Its a BUG!")
 
 If, by any slim chance, you have found a bug, please report us to Our Mail: <attendermobile@gmail.com>
 
