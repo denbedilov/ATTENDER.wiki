@@ -11,14 +11,14 @@ We make our goal to help you go to events with ease.
 
 <p>
 Whether you are at home, walking the street' or getting advice from a friend,
-Whether you are looking for a specific event or just wondering what's out there,
-Attender will help you to find the right conference or event!
+whether you are looking for a specific event or just wondering what's out there,
+attender will help you to find the right conference or event!
 </p>
 
 ###Product Description 
 Attender is an Android based app.
 The app will feature :
-* Attended event calender
+* Attended event calendar
 * Event search
 * Event details screen
 * Chat room with all the attendees
