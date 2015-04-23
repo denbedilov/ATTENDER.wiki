@@ -24,10 +24,10 @@ Coding Conventions
 
 |  -  | **Capabilities** | **Priority** | **Description** | **Risks** |
 | --- | --- | ---| --- | --- |
-| 1 | Show Events | high | this is the main feature of the app | None |
-| 2 | Facebook Login | High | login to system using Facebook account | Problem Using API's |
+| 1 | Show Events | High | This is the main feature of the app | None |
+| 2 | Facebook Login | High | Login to system using Facebook account | Problem Using API's |
 | 3 | Event Search | High | Ability to search for an event | <ul><li>Connection failure</li> <li>Server running Errors</li><ul> |
-| 4 | Chat | low | ability to chat with others attendees | <ul><li>Sever Failure</li><li>based on the features above</li><ul> |
+| 4 | Chat | Low | Ability to chat with others attendees | <ul><li>Sever Failure</li><li>based on the features above</li><ul> |
 
 
 ##Risks Management
