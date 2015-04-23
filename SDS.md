@@ -29,7 +29,7 @@
 ####[Development Page] (https://github.com/denbedilov/ATTENDER/wiki/Development)
 
 ####Diagrams
-######[[https://github.com/denbedilov/ATTENDER/wiki/Class-Diagram-and-CRC-Cards]]
+######[[Class Diagram and CRC|https://github.com/denbedilov/ATTENDER/wiki/Class-Diagram-and-CRC-Cards]]
 
 #####[[Deployment Diagram|https://github.com/denbedilov/ATTENDER/wiki/Deployment-Diagram]]
 
