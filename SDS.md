@@ -1,5 +1,14 @@
 # Software Design Specification
 
+#### Capabilities  
+
+|  -  | **Capabilities** | **Priority** | **Description** | **Risks** |
+| --- | --- | ---| --- | --- |
+| 1 | Show Events | High | This is the main feature of the app | None |
+| 2 | Facebook Login | High | Login to system using Facebook account | Problem Using API's |
+| 3 | Event Search | High | Ability to search for an event | <ul><li>Connection failure</li> <li>Server running Errors</li><ul> |
+| 4 | Chat | Low | Ability to chat with others attendees | <ul><li>Sever Failure</li><li>based on the features above</li><ul> |
+
 ####Design Main Goals:
 * **GAE Based Server** - # As we lack of knowledge in server building, we'll start with building GAE server 
 * **Data Base** - The Db is a very important feature of our product, so we'll work on it after the server is up and running
