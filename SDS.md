@@ -1,14 +1,5 @@
 # Software Design Specification
 
-#### Capabilities  
-
-|  -  | **Capabilities** | **Priority** | **Description** | **Risks** |
-| --- | --- | ---| --- | --- |
-| 1 | Show Events | High | This is the main feature of the app | None |
-| 2 | Facebook Login | High | Login to system using Facebook account | Problem Using API's |
-| 3 | Event Search | High | Ability to search for an event | <ul><li>Connection failure</li> <li>Server running Errors</li><ul> |
-| 4 | Chat | Low | Ability to chat with others attendees | <ul><li>Sever Failure</li><li>based on the features above</li><ul> |
-
 ####Design Main Goals:
 * **GAE Based Server** - # As we lack of knowledge in server building, we'll start with building GAE server 
 * **Data Base** - The Db is a very important feature of our product, so we'll work on it after the server is up and running
@@ -20,13 +11,20 @@
 * **Verification Engine** - Build an engine to Verify users and needed data
 * **Chat** - Caht rooms management, selected data saving on the server. we leave this feature to the end as it is a feature not needed for the base system to run
 
+#### Capabilities  
+
+|  -  | **Capabilities** | **Priority** | **Description** | **Risks** |
+| --- | --- | ---| --- | --- |
+| 1 | Show Events | High | This is the main feature of the app | None |
+| 2 | Facebook Login | High | Login to system using Facebook account | Problem Using API's |
+| 3 | Event Search | High | Ability to search for an event | <ul><li>Connection failure</li> <li>Server running Errors</li><ul> |
+| 4 | Chat | Low | Ability to chat with others attendees | <ul><li>Sever Failure</li><li>based on the features above</li><ul> |
 
 ####Product Distribution:
 * **Events Shown in Calendar and List** - This is a main feature of the app ,thus it will be implemented first
 * **Facebook Connect** - To manage user
 * **Event Search** - a Key feature in the product ,based on last featured
 * **Chat With Attendees** - To maintain the chat and open chat rooms
-
 
 ####[Development Page] (https://github.com/denbedilov/ATTENDER/wiki/Development)
 
