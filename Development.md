@@ -30,7 +30,7 @@ Coding Conventions
 | 4 | Chat | low | ability to chat with others attendees | <ul><li>Sever Failure</li><li>based on the features above</li><ul> |
 
 
-
+##Risks Management
 
 | **Risk** | **Effect Level** | **Propability** | **Avoidance Steps** | **Realization of Risk** |
 | --- | --- | --- | --- | --- |
