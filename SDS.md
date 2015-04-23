@@ -17,6 +17,7 @@
 * **Facebook Connect** - To manage user
 * **Event Search** - a Key feature in the product ,based on last featured
 * **Chat With Attendees** - To maintain the chat and open chat rooms
+####[Development Page] (https://github.com/denbedilov/ATTENDER/wiki/Development)
 
 ####Diagrams
 ######[[Class Diagram|https://github.com/denbedilov/ATTENDER/wiki/Class-Diagram]]
@@ -27,7 +28,7 @@
 
 #####[[Sequence Diagram|https://github.com/denbedilov/ATTENDER/wiki/Sequence-Diagram]]
 
-####[Development Page] (https://github.com/denbedilov/ATTENDER/wiki/Development)
+
 ####Document
 **For More Info:** [SDS DOC](https://docs.google.com/document/d/19obyqOEDdvCUxkuxdN7V9fozt9BpKwmcDeCMdvN_Yhk/edit?usp=sharing) 
 
