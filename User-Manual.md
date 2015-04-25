@@ -10,9 +10,9 @@ We make our goal to help you go to events with ease.
 </p>
 
 <p>
-Whether you are at home, walking the street' or getting advice from a friend,
+Whether you are at home, walking the street, or getting advice from a friend,
 whether you are looking for a specific event or just wondering what's out there,
-attender will help you to find the right conference or event!
+Attender will help you to find the right conference or event!
 </p>
 
 ###Product Description 
@@ -48,7 +48,7 @@ This app require registration by email or with Facebook!
 
 Every question will be answered in Our Mail: <attendermobile@gmail.com>
 
-**This App Isnt Released Yet!**
+**This App Isn't Released Yet!**
 
 ##Bug Report (AKA:"Oh No! Its a BUG!")
 
