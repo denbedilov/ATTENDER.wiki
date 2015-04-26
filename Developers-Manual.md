@@ -59,7 +59,8 @@ please read the license before using or forking.
 
 
 ###Files Structure
-[Android Project Overview](https://developer.android.com/tools/projects/index.html)
+[Android Project Overview](https://developer.android.com/tools/projects/index.html#ProjectFiles)
+
 Full tree view will be added shortly...
 
 ###Compilation
