@@ -25,7 +25,7 @@
   [Visual tasks board ](https://huboard.com/denbedilov/ATTENDER#)
 
 ###### Screenshots of the visual task board at the beginning of rotation:
-[LINK](http://postimg.org/image/j6axearfh/)
+[LINK](http://postimg.org/image/4evvyneqt/)
 ###### Screenshots of the visual task board at the end of rotation:
 
 ###Implementation evaluation plan
