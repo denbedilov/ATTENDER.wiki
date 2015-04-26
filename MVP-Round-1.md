@@ -16,4 +16,4 @@
 ######Tasks table for this round
 [Round 1 tasks table](https://docs.google.com/document/d/12gH-WkO4qj87C6uVDN3nkn02z0TFAGzd78sam6VOG-g/edit)
 
-[Visual tasks board ](https://docs.google.com/document/d/1csPqbOQ2GHLkxuP9Vl5uy8RbrN0oAV2IlZ1foCNWNLg/edit?usp=sharing)
+[Visual tasks board ](https://huboard.com/denbedilov/ATTENDER#)
