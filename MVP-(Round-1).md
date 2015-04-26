@@ -20,9 +20,9 @@
 
 ### Task Status
 ###### Tasks table for this round:
-  [Round 1 tasks table](https://docs.google.com/document/d/12gH-WkO4qj87C6uVDN3nkn02z0TFAGzd78sam6VOG-g/edit)
+  [Round 1 tasks table](https://github.com/denbedilov/ATTENDER/issues)
 
-  [Visual tasks board ](https://docs.google.com/document/d/1csPqbOQ2GHLkxuP9Vl5uy8RbrN0oAV2IlZ1foCNWNLg/edit?usp=sharing)
+  [Visual tasks board ](https://huboard.com/denbedilov/ATTENDER#)
 
 ###### Screenshots of the visual task board at the beginning of rotation:
 [LINK](http://postimg.org/image/j6axearfh/)
@@ -38,4 +38,9 @@
 [Useful Links](https://github.com/denbedilov/ATTENDER/wiki/Useful-Links)
 
 
+###Summaries
+######Meetings summaries and weekly summaries
+[LINK](https://github.com/denbedilov/ATTENDER/wiki/SCRUM)
 
+######
+[LINK](https://docs.google.com/document/d/1RlXhyMKKvjOAceZ-dI9XOXoNzJMPN_kwjKW4ypUHVYc/edit?usp=sharing)
