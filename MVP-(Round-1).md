@@ -31,7 +31,8 @@
 
 
 ###Diagrams required for this round
-[Deployment Diagram](https://github.com/denbedilov/ATTENDER/wiki/Deployment-Diagram): Contains the complete design scheme of the application, Can be useful for building the database and the application.
+[Deployment Diagram](https://github.com/denbedilov/ATTENDER/wiki/Deployment-Diagram)
+Contains the complete design scheme of the application, Can be useful for building the database and the application.
 
 [Database Diagram](https://github.com/denbedilov/ATTENDER/wiki/Database-Diagram): Contains the database design and all its components, must for building database.
 
