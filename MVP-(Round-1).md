@@ -20,7 +20,7 @@
 
 ### Task Status
 ###### Tasks table for this round:
-  [tasks table](https://github.com/denbedilov/ATTENDER/issues)
+  [Tasks table](https://github.com/denbedilov/ATTENDER/issues)
 
   [Visual tasks board ](https://huboard.com/denbedilov/ATTENDER#)
 
