@@ -1,0 +1,81 @@
+#Developer Manual
+
+###Where is the Code?
+**The latest stable code will be here, on our Github account.**
+We have decided to use GitHub as our code host due to the wide familiarity with the Git tool.
+ 
+######To grab and modify the code, you need to **pull** the code, or **clone** it the first time. 
+######To create your own copy the code, you need to **fork** the code.
+
+**Use this Code With Android Studio!**
+
+
+At this point, we allow people to fork it. In the future, forks will be blocked to give only our developers the option to upgrade the code.
+
+####Bear In Mind!
+Dear Dev, Don't push an update too frequently!
+Remember to only push a stable cade, containing the agreed features.
+If you wish to add a feature that does not in our list as of stage, please create it on your OWN fork, and create an Issue or contact us.
+
+###License
+Our program is licensed under BSD3 Open Source License.
+
+please read the license before using or forking.
+
+>Attender Mobile
+>
+>Azrielli, the engineering college of Jerusalem
+>
+>2015
+>
+>In the original BSD license, the occurrence of "copyright holder" in the 3rd clause read >"ORGANIZATION", placeholder for "University of California". In the original BSD license, both 
+>occurrences of the phrase "COPYRIGHT HOLDERS AND CONTRIBUTORS" in the disclaimer read 
+>"REGENTS AND CONTRIBUTORS".
+>
+>
+>Copyright (c) 2015, Attender Mobile
+>
+>All rights reserved.
+>
+>Redistribution and use in source and binary forms, with or without modification, are permitted provided >that the following conditions are met:
+>
+> 1. Redistributions of source code must retain the above copyright notice, this list of conditions and the 
+>following disclaimer.
+> 2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and 
+>the following disclaimer in the documentation and/or other materials provided with the distribution.
+> 3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse 
+> or promote products derived from this software without specific prior written permission.
+>
+>
+>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY 
+>EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF 
+>MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL 
+>THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, 
+>SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, 
+>PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR 
+>BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN 
+>CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY 
+>WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+###Files Structure
+[Android Project Overview](https://developer.android.com/tools/projects/index.html)
+Full tree view will be added shortly...
+
+###Compilation
+* Copy the app directory to you Android Studio project folder.
+* Import the project to Android Studio
+* Build with Android Studio
+
+###Testing
+Testing will be done with Android Studio's Emulator for now.
+
+**Weeklies** - will be out once a week for selected tester, info will be soon... 
+
+###Where is the Bug List?
+The bug list will be sound in the Development Progress Wiki page.
+This will be relevant once the alpha version will be out for testing.
+
+#####Code Comments
+As you can see, there aren't much of commenting in the code.
+This will be fixed soon when the first release will be out. 
