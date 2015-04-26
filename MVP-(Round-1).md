@@ -42,5 +42,8 @@
 ######Meetings summaries and weekly summaries
 [LINK](https://github.com/denbedilov/ATTENDER/wiki/SCRUM)
 
-######
+######Customer opinion
 [LINK](https://docs.google.com/document/d/1RlXhyMKKvjOAceZ-dI9XOXoNzJMPN_kwjKW4ypUHVYc/edit?usp=sharing)
+
+
+
