@@ -45,9 +45,16 @@
 [Useful Links](https://github.com/denbedilov/ATTENDER/wiki/Useful-Links)
 <p>Contains android guides that can help for build the application.</p>
 
-###User Stories
-In this round we will implement the following user stories, detailed on our [SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit) page
+###User Stories and testings
+In this round we will implement the following user stories, detailed on our [SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit) page:
+US 2 - Search for an event that interests me.
+US 3 - Getting information about events.
+| # |             User Stories              |   Story complition test      |
+|---|---------------------------------------|------------------------------|
+| 2 | Search for an event that interests me | To determine that this story completed the user will be able to perform successful event search on the application |
+| 3 | Getting information about events      | To determine that this story completed the user will be able to see information about the chosen story |
 
+To determine successful completion of the iteration, user will be able to create an account, log in into the created account, view the site navigation menu, and log out from the account.
 ###Summaries
 ######Meetings summaries and weekly summaries
 [LINK](https://github.com/denbedilov/ATTENDER/wiki/SCRUM)
