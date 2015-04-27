@@ -45,6 +45,8 @@
 [Useful Links](https://github.com/denbedilov/ATTENDER/wiki/Useful-Links)
 <p>Contains android guides that can help for build the application.</p>
 
+###User Stories
+In this round we will implement the following user stories, detailed on our [SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit) page
 
 ###Summaries
 ######Meetings summaries and weekly summaries
