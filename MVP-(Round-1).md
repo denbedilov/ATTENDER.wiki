@@ -52,7 +52,7 @@ US 2 - Search for an event that interests me.
 
 US 3 - Getting information about events.
 
-| # |             User Stories              |   Story complition test      |
+| # |             User Story                |   Story complition test      |
 |---|---------------------------------------|------------------------------|
 | 2 | Search for an event that interests me | To determine that this story completed the user will be able to perform successful event search on the application |
 | 3 | Getting information about events      | To determine that this story completed the user will be able to see information about the chosen story |
