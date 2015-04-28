@@ -1,4 +1,4 @@
-#Goal 1 - Show Events 
+#Goal 1 - Show Events (MVP Round 1)
 ----
 
 ### Round Goals
