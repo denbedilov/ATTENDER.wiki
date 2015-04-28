@@ -5,7 +5,7 @@
 We have decided to use GitHub as our code host due to the wide familiarity with the Git tool.
  
 ######To grab and modify the code, you need to **pull** the code, or **clone** it the first time. 
-######To create your own copy the code, you need to **fork** the code.
+######To create your own copy of the code, you need to **fork** the code.
 
 **Use this Code With Android Studio!**
 
@@ -74,7 +74,7 @@ Testing will be done with Android Studio's Emulator for now.
 **Weeklies** - will be out once a week for selected tester, info will be soon... 
 
 ###Where is the Bug List?
-The bug list will be sound in the Development Progress Wiki page.
+The bug list will be found in the Development Progress Wiki page.
 This will be relevant once the alpha version will be out for testing.
 
 #####Code Comments
