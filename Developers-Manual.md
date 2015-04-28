@@ -74,7 +74,7 @@ Testing will be done with Android Studio's Emulator for now.
 **Weeklies** - will be out once a week for selected tester, info will be soon... 
 
 ###Where is the Bug List?
-The bug list will be found in the Development Progress Wiki page.
+The bug list will be found in the [[Development Progress|https://github.com/denbedilov/ATTENDER/wiki/Development-Progress]] Wiki page.
 This will be relevant once the alpha version will be out for testing.
 
 #####Code Comments
