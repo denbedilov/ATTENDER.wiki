@@ -22,7 +22,7 @@
 ###### Tasks table for this round:
   [Tasks table](https://github.com/denbedilov/ATTENDER/issues)
 
-  [Visual tasks board ](https://huboard.com/denbedilov/ATTENDER#)
+  [Visual tasks board ] (https://huboard.com/denbedilov/ATTENDER#)
 
 ###### Screenshots of the visual task board at the beginning of rotation:
 [LINK](http://postimg.org/image/4evvyneqt/)
