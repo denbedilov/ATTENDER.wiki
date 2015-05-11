@@ -1,0 +1,68 @@
+#Goal 2 - Show Attendings (Round 2)
+----
+
+### Round Goals
+| Priority |           Goal            |           Details            |
+|----------|---------------------------|------------------------------|
+|    1     | FB login and save user details on server |    APP will implement FB login and send to server  details about the user e.g FB id |
+|    2     | Attend |  APP side will send user id and event id, so server could save in DB the connection between them |
+|    3     | Attendees | APP side would ask from server for all attendees for some event, and will show it in list| 
+|    4     | FB friend | APP side will pull from FB user's friend, and from server attendees and cross between them |
+|    5     | Calendar  | APP will present all events that user attending in calendar
+|    6     | Chat research | Server side will start collecting information about how implement the chat
+
+
+### Team members for this round
+######Application Team
+* Shai Pe'er
+* Rita Markovich
+* Denys Bedilov
+
+######Server Team
+* Olesya Shapira
+* Itamar Sharify
+
+### Task Status
+###### Tasks table for this round:
+  [Tasks table](https://github.com/denbedilov/ATTENDER/milestones/Iter-2%20-%20Attendings)
+
+  [Visual tasks board ] (https://huboard.com/denbedilov/ATTENDER#/)
+
+###### Screenshots of the visual task board at the beginning of rotation:
+[LINK](http://postimg.org/image/4evvyneqt/)
+###### Screenshots of the visual task board at the end of rotation:
+
+###Implementation evaluation plan
+
+
+###Diagrams required for this round
+[Deployment Diagram](https://github.com/denbedilov/ATTENDER/wiki/Deployment-Diagram)
+<p>Contains the complete design scheme of the application, Can be useful for building the database and the application.</p>
+
+[Database Diagram](https://github.com/denbedilov/ATTENDER/wiki/Database-Diagram)
+<p>Contains the database design and all its components, must for building database.</p>
+
+[Useful Links](https://github.com/denbedilov/ATTENDER/wiki/Useful-Links)
+<p>Contains android guides that can help for build the application.</p>
+
+###User Stories and testings
+In this round we will implement the following user stories, detailed on our [SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit) page:
+
+US 2 - Search for an event that interests me.
+
+US 3 - Getting information about events.
+
+| # |             User Story                |   Story complition test      |
+|---|---------------------------------------|------------------------------|
+| 2 | Search for an event that interests me | To determine that this story completed the user will be able to perform successful event search on the application |
+| 3 | Getting information about events      | To determine that this story completed the user will be able to see information about the chosen story |
+
+###Summaries
+######Meetings summaries and weekly summaries
+[LINK](https://github.com/denbedilov/ATTENDER/wiki/SCRUM)
+
+######Customer opinion
+
+
+######Round summary
+
