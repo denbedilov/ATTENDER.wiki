@@ -32,10 +32,14 @@ e.g. "1d" for one day
 >Cities list:
 > * Jerusalem
 > * Ra'anana
-> * Herzeliya
-> * Tel Aviv
+> * Herzeliyya
+> * Tel Aviv-Yafo
 > * Haifa
-> (More to come)
+> * Rekhovot
+> * Kefar Sava
+> * Ramat Gan
+> * Netanya
+> * Modi'in
 ####Bear In Mind!
 Dear Dev, Don't push an update too frequently!
 Remember to only push a stable cade, containing the agreed features.
