@@ -7,11 +7,35 @@ We have decided to use GitHub as our code host due to the wide familiarity with 
 ######To grab and modify the code, you need to **pull** the code, or **clone** it the first time. 
 ######To create your own copy of the code, you need to **fork** the code.
 
-**Use this Code With Android Studio!**
-
+**For the Application: Use this Code With Android Studio!**
+**For the Server: Use Pycharm!**
 
 At this point, we allow people to fork it. In the future, forks will be blocked to give only our developers the option to upgrade the code.
 
+###Communication with the Server
+* To interact with the server, you'll need to use GET and POST methods (each language and its equivalents)
+* The server act as an API server, which it'll only reply to GET's
+
+
+####HOW TO MAKE A QUERY?
+To make a query of events, all you need it to use get with the following parameters:
+
+* city - City name from a selected list (list below)
+* category - any category
+* time - Relative time from now, a number following by a letter of option.
+e.g. "1d" for one day
+
+>**All of the values have to be with first letter capitalized**
+   
+>**All parameters name are without capitalized letters**
+
+>Cities list:
+> * Jerusalem
+> * Ra'anana
+> * Herzeliya
+> * Tel Aviv
+> * Haifa
+> (More to come)
 ####Bear In Mind!
 Dear Dev, Don't push an update too frequently!
 Remember to only push a stable cade, containing the agreed features.
