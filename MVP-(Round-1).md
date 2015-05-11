@@ -65,5 +65,4 @@ US 3 - Getting information about events.
 [LINK](https://docs.google.com/document/d/1RlXhyMKKvjOAceZ-dI9XOXoNzJMPN_kwjKW4ypUHVYc/edit?usp=sharing)
 
 ######Round summary
-
-
+[LINK] (https://docs.google.com/document/d/1dPn02GfdCQsW_VPBg2RDMDj-gIlWZVDNJJMjDxyTNBQ/edit?usp=sharing)
