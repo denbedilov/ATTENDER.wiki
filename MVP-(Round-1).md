@@ -27,6 +27,7 @@
 ###### Screenshots of the visual task board at the beginning of rotation:
 [LINK](http://postimg.org/image/4evvyneqt/)
 ###### Screenshots of the visual task board at the end of rotation:
+[LINK](http://s21.postimg.org/3whmirlwn/GIT_TASKBOARD.jpg)
 
 ###Implementation evaluation plan
 | # |           Goal            |           Evaluation         |
