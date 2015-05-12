@@ -12,6 +12,7 @@ We have decided to use GitHub as our code host due to the wide familiarity with 
 
 At this point, we allow people to fork it. In the future, forks will be blocked to give only our developers the option to upgrade the code.
 
+##API
 ###Communication with the Server
 * To interact with the server, you'll need to use GET and POST methods (each language and its equivalents)
 * The server act as an API server, which it'll only reply to GET's
@@ -24,6 +25,9 @@ To make a query of events, all you need it to use get with the following paramet
 * category - any category
 * time - Relative time from now, a number following by a letter of option.
 e.g. "1d" for one day
+
+
+The response will be a JSON containing the events.
 
 >**All of the values have to be with first letter capitalized**
    
@@ -40,7 +44,25 @@ e.g. "1d" for one day
 > * Ramat Gan
 > * Netanya
 > * Modi'in
-####Bear In Mind!
+
+####LOGIN Command
+The format is:
+attender-mobile.appspot.com/login?id=[ID]&username=[NAME]
+
+####ATTEND 
+The format is:
+attender-mobile.appspot.com/attend?id=[USER_ID]&eventid=[EVENT_ID]
+
+####get ATTENDEES list
+The format is:
+attender-mobile.appspot.com/attendees?eventid=[EVENT_ID]
+
+The server response will be an User Names list in JSON format
+
+####ADD to Calendar
+> will be updated soon
+
+####Bare In Mind!
 Dear Dev, Don't push an update too frequently!
 Remember to only push a stable cade, containing the agreed features.
 If you wish to add a feature that does not in our list as of stage, please create it on your OWN fork, and create an Issue or contact us.
