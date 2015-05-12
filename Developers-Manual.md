@@ -81,7 +81,7 @@ The server response will be an User Full Names and ID's list in JSON format
 | Action| Description | Page | Parameters | Response | Example |
 | --- | --- | --- | --- | --- | --- |
 | Login | Log in to the service using your ID | /login | <ul><li>id - User ID</li><li>firstname - first name</li> <li> lastname - last name</li></ul> | 200 OK or 400 ERROR | attender-mobile.appspot.com/login?id=12e1221d12&firstname=john&lastname=smith |
-| Attend | Attend to a selected event | /attend | <ul><li>id - USER_ID</li><li>eventid - EVENT_ID </ul></li>|  200 OK or 400 ERROR | attender-mobile.appspot.com/attend?id=1w212e12&eventid=12313123 |
+| Attend | Attend to a selected event | /attend | <ul><li>id - USER_ID</li><li>eventid - EVENT_ID </ul></li>|  200 OK or 400 ERROR (missing id or not found) | attender-mobile.appspot.com/attend?id=1w212e12&eventid=12313123 |
 | get ATTENDEES list | Get a list of all registered people who attended to this event | /attendees | <ul><li>eventid - EVENT-ID</li></ul> | JSON containing all attendees ID and full names | attender-mobile.appspot.com/attendees?eventid=12313123 |
 | Calendar sync | Get a list of all attended events on a specific date | /calendar | <ul><li>id - USER-ID</li><li>date - DATE in milliseconds</li></ul> | JSON containing all attended events | attender-mobile.appspot.com/calendar?id=12313123&date=31211131313 |
 ###License
