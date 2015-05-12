@@ -17,15 +17,18 @@ At this point, we allow people to fork it. In the future, forks will be blocked 
 ##Communication with the Server
 * To interact with the server, you'll need to use GET and POST methods (each language and its equivalents)
 * The server act as an API server, which it'll only reply to GET's
-
+#####Server Link
+Communication with the server will be using the following link:
+> attender-mobile.appspot.com
 
 ####HOW TO MAKE A QUERY?
+Use the "/api" page.
 To make a query of events, all you need it to use get with the following parameters:
 
 * city - City name from a selected list (list below)
 * category - any category
 * time - Relative time from now, a number following by a letter of option.
-e.g. "1d" for one day
+e.g. "attender-mobile.appspot.com/api?time=1d" for up to one day from now events
 
 
 The response will be a JSON containing the events.
