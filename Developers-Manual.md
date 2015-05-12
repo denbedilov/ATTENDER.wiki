@@ -1,6 +1,7 @@
 
 #Where is the Code?
 **The latest stable code will be here, on our Github account.**
+
 We have decided to use GitHub as our code host due to the wide familiarity with the Git tool.
  
 ######To grab and modify the code, you need to **pull** the code, or **clone** it the first time. 
