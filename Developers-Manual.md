@@ -62,10 +62,6 @@ The server response will be an User Full Names and ID's list in JSON format
 ####ADD to Calendar
 > will be updated soon
 
-####Bare In Mind!
-Dear Dev, Don't push an update too frequently!
-Remember to only push a stable cade, containing the agreed features.
-If you wish to add a feature that does not in our list as of stage, please create it on your OWN fork, and create an Issue or contact us.
 
 ###License
 Our program is licensed under BSD3 Open Source License.
