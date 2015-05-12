@@ -8,6 +8,7 @@ We have decided to use GitHub as our code host due to the wide familiarity with 
 ######To create your own copy of the code, you need to **fork** the code.
 
 **For the Application: Use this Code With Android Studio!**
+
 **For the Server: Use Pycharm!**
 
 At this point, we allow people to fork it. In the future, forks will be blocked to give only our developers the option to upgrade the code.
