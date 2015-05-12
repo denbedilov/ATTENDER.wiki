@@ -49,15 +49,21 @@ The response will be a JSON containing the events.
 > * Netanya
 > * Modi'in
 
-####LOGIN Command - _**/login**_
+####LOG IN Command - _**/login**_
+>If you wish to log in to the service, you'll first need to get a Facebook ID
+
 The format is:
 attender-mobile.appspot.com/login?id=[ID]&username=[NAME]&lastname=[LASTNAME]
 
 ####ATTEND - _**/attend**_
+>To mark event as attended use this
+
 The format is:
 attender-mobile.appspot.com/attend?id=[USER_ID]&eventid=[EVENT_ID]
 
 ####get ATTENDEES list - _**/attndees**_
+>Get all attendees list of a selected event
+
 The format is:
 attender-mobile.appspot.com/attendees?eventid=[EVENT_ID]
 
