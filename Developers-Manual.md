@@ -47,7 +47,7 @@ The response will be a JSON containing the events.
 
 ####LOGIN Command
 The format is:
-attender-mobile.appspot.com/login?id=[ID]&username=[NAME]
+attender-mobile.appspot.com/login?id=[ID]&username=[NAME]&lastname=[LASTNAME]
 
 ####ATTEND 
 The format is:
@@ -57,7 +57,7 @@ attender-mobile.appspot.com/attend?id=[USER_ID]&eventid=[EVENT_ID]
 The format is:
 attender-mobile.appspot.com/attendees?eventid=[EVENT_ID]
 
-The server response will be an User Names list in JSON format
+The server response will be an User Full Names and ID's list in JSON format
 
 ####ADD to Calendar
 > will be updated soon
