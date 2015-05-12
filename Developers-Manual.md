@@ -1,6 +1,5 @@
-#Developer Manual
 
-###Where is the Code?
+#Where is the Code?
 **The latest stable code will be here, on our Github account.**
 We have decided to use GitHub as our code host due to the wide familiarity with the Git tool.
  
@@ -12,8 +11,8 @@ We have decided to use GitHub as our code host due to the wide familiarity with 
 
 At this point, we allow people to fork it. In the future, forks will be blocked to give only our developers the option to upgrade the code.
 
-##API
-###Communication with the Server
+#API
+##Communication with the Server
 * To interact with the server, you'll need to use GET and POST methods (each language and its equivalents)
 * The server act as an API server, which it'll only reply to GET's
 
