@@ -22,7 +22,7 @@ Communication with the server will be using the following link:
 > attender-mobile.appspot.com
 
 ####HOW TO MAKE A QUERY?
-Use the "/api" page.
+Use the _**/api**_ page.
 To make a query of events, all you need it to use get with the following parameters:
 
 * city - City name from a selected list (list below)
@@ -49,21 +49,21 @@ The response will be a JSON containing the events.
 > * Netanya
 > * Modi'in
 
-####LOGIN Command
+####LOGIN Command - _**/login**_
 The format is:
 attender-mobile.appspot.com/login?id=[ID]&username=[NAME]&lastname=[LASTNAME]
 
-####ATTEND 
+####ATTEND - _**/attend**_
 The format is:
 attender-mobile.appspot.com/attend?id=[USER_ID]&eventid=[EVENT_ID]
 
-####get ATTENDEES list
+####get ATTENDEES list - _**/attndees**_
 The format is:
 attender-mobile.appspot.com/attendees?eventid=[EVENT_ID]
 
 The server response will be an User Full Names and ID's list in JSON format
 
-####ADD to Calendar
+####ADD to Calendar 
 > will be updated soon
 
 
