@@ -29,7 +29,7 @@
   [Visual tasks board ] (https://huboard.com/denbedilov/ATTENDER#/)
 
 ###### Screenshots of the visual task board at the beginning of rotation:
-[LINK](http://upng.co.il/uploads/44126b12844dacfaf15e11d9deaf04e8.png)
+[LINK](http://upng.co.il/uploads/d93a1160018ad811c23b2b52b0568fb1.jpg)
 ###### Screenshots of the visual task board at the end of rotation:
 
 ###Diagrams required for this round
@@ -67,4 +67,3 @@ US 7 - Events Calendar
 
 
 ######Round summary
-
