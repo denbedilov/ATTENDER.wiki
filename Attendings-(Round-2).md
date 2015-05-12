@@ -29,7 +29,7 @@
   [Visual tasks board ] (https://huboard.com/denbedilov/ATTENDER#/)
 
 ###### Screenshots of the visual task board at the beginning of rotation:
-[LINK](http://postimg.org/image/4evvyneqt/)
+[LINK](http://upng.co.il/image/1431427275)
 ###### Screenshots of the visual task board at the end of rotation:
 
 ###Diagrams required for this round
