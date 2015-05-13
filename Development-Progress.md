@@ -3,7 +3,7 @@
 | Version Number | Feature Added | Known Bugs | Fix Due Date |
 | --- | --- | --- | --- |
 | 0.0.1 | None, Just initial GUI | Nothing Works | 15.5.15 |
-| 0.1.0 | Search by Type, City  or Time | <ul><li>no loading icons</li><li>no scrolling</li><li>Not Working on some devices</li></ul> | no due date for now | 
+| 0.1.0 | Search by Type, City  or Time | <ul><li>no loading icons</li><li>no scrolling</li><li>Not Working on some devices</li><li>Attendees number is hardcoded</li></ul> | no due date for now | 
 
 ###Bug List
 > This list will be updated as soon as the application will be published
