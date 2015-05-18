@@ -17,6 +17,7 @@ At this point, we allow people to fork it. In the future, forks will be blocked 
 ##Communication with the Server
 * To interact with the server, you'll need to use GET and POST methods (each language and its equivalents)
 * The server act as an API server, which it'll only reply to GET's
+
 #####Server Link
 Communication with the server will be using the following link:
 > attender-mobile.appspot.com
