@@ -53,19 +53,19 @@ The response will be a JSON containing the events.
 >If you wish to log in to the service, you'll first need to get a Facebook ID
 
 The format is:
-attender-mobile.appspot.com/login?id=[ID]&username=[NAME]&lastname=[LASTNAME]
+attender-mobile.appspot.com/login?id=[ID]&token=[Fb access token]
 
 ####ATTEND - _**/attend**_
 >To mark event as attended use this
 
 The format is:
-attender-mobile.appspot.com/attend?id=[USER_ID]&eventid=[EVENT_ID]
+attender-mobile.appspot.com/attend?token=[Fb access token]&eventid=[EVENT_ID]
 
 ####get ATTENDEES list - _**/attndees**_
 >Get all attendees list of a selected event
 
 The format is:
-attender-mobile.appspot.com/attendees?eventid=[EVENT_ID]
+attender-mobile.appspot.com/attendees?eventid=[EVENT_ID]&token=[Fb access token]
 
 The server response will be an User Full Names and ID's list in JSON format
 
@@ -73,7 +73,7 @@ The server response will be an User Full Names and ID's list in JSON format
 >Get attended events on a specific date
 
 The format is:
-attender-mobile.appspot.com/calendar?date=[DATE]&id=[USERID]
+attender-mobile.appspot.com/calendar?date=[DATE]&token=[Fb access token]
 
 The server response will be an User Full Names and ID's list in JSON format
 
@@ -81,9 +81,9 @@ The server response will be an User Full Names and ID's list in JSON format
 | Action| Description | Page | Parameters | Server Response | Example |
 | --- | --- | --- | --- | --- | --- |
 | Login | Log in to the service using your ID | /login | <ul><li>id - User Fb ID</li><li>token - Fb session token</li></ul> | <ul><li>200 OK</li><li> 400 ERROR: Missing Parameter</li><li>401 ERROR: Aouth Failed</li></ul> | attender-mobile.appspot.com/login?id=123123145&token=12e12swe2e |
-| Attend | Attend to a selected event | /attend | <ul><li>id - USER_ID</li><li>eventid - EVENT_ID </ul></li>|  <ul><li>200 OK </li><li> 400 ERROR: Missing User ID</li><li>401 ERROR: Missing Event ID</li><li>402 ERROR: Event ID Not Found</li><li>403 ERROR: No Such User</ul></li> | attender-mobile.appspot.com/attend?id=1w212e12&eventid=12313123 |
-| get ATTENDEES list | Get a list of all registered people who attended to this event | /attendees | <ul><li>eventid - EVENT-ID</li><li>token - Fb session token</li></ul> | <ul><li>200 - JSON containing all attendees ID and full names</li><li>400 ERROR: Missing Parameter</li><li>401 ERROR: No Such ID</li><li>402 ERROR: No Attendees</ul></li> | attender-mobile.appspot.com/attendees?eventid=12313123 |
-| Calendar sync | Get a list of all attended events on a specific date | /calendar | <ul><li>id - USER-ID</li><li>date - DATE in milliseconds</li></ul> | <ul><li>200 - JSON containing all attended events</li><li>400 ERROR: No Events</ul></li> | attender-mobile.appspot.com/calendar?id=12313123&date=31211131313 |
+| Attend | Attend to a selected event | /attend | <ul><li>token - Fb access token</li><li>eventid - EVENT_ID </ul></li>|  <ul><li>200 OK </li><li> 400 ERROR: Missing User ID</li><li>401 ERROR: Missing Event ID</li><li>402 ERROR: Event ID Not Found</li><li>403 ERROR: No Such User</ul></li> | attender-mobile.appspot.com/attend?token=1w212e12&eventid=12313123 |
+| get ATTENDEES list | Get a list of all registered people who attended to this event | /attendees | <ul><li>eventid - EVENT-ID</li><li>token - Fb session token</li></ul> | <ul><li>200 - JSON containing all attendees ID and full names</li><li>400 ERROR: Missing Parameter</li><li>401 ERROR: No Such ID</li><li>402 ERROR: No Attendees</ul></li> | attender-mobile.appspot.com/attendees?eventid=12313123&token=1213123 |
+| Calendar sync | Get a list of all attended events on a specific date | /calendar | <ul><li>token- Fb token</li><li>date - DATE in milliseconds</li></ul> | <ul><li>200 - JSON containing all attended events</li><li>400 ERROR: No Events</ul></li> | attender-mobile.appspot.com/calendar?token=12313123&date=31211131313 |
 ###License
 Our program is licensed under BSD3 Open Source License.
 
