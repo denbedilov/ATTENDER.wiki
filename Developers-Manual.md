@@ -50,7 +50,7 @@ The response will be a JSON containing the events.
 > * Netanya
 > * Modi'in
 
-####LOG IN Command - _**/login**_
+####LOGIN Command - _**/login**_
 >If you wish to log in to the service, you'll first need to get a Facebook ID
 
 The format is:
@@ -62,23 +62,23 @@ attender-mobile.appspot.com/login?id=[ID]&token=[Fb access token]
 The format is:
 attender-mobile.appspot.com/attend?token=[Fb access token]&eventid=[EVENT_ID]
 
-####get ATTENDEES list - _**/attndees**_
+####get ATTENDEES list - _**/attendees**_
 >Get all attendees list of a selected event
 
 The format is:
 attender-mobile.appspot.com/attendees?eventid=[EVENT_ID]&token=[Fb access token]
 
-The server response will be an User Full Names and ID's list in JSON format
+The server response will be an User Full Names list in JSON format. FB friends of the user will get fbf="true"
 
-####ADD to Calendar 
->Get attended events on a specific date
+####Calendar 
+>Get attended events for user
 
 The format is:
-attender-mobile.appspot.com/calendar?date=[DATE]&token=[Fb access token]
+attender-mobile.appspot.com/calendar?token=[Fb access token]
 
-The server response will be an User Full Names and ID's list in JSON format
+The server response will be an list of all events that user attend in JSON format
 
-###Summery of all API options
+###Summary of all API options
 | Action| Description | Page | Parameters | Server Response | Example |
 | --- | --- | --- | --- | --- | --- |
 | Login | Log in to the service using your ID | /login | <ul><li>id - User Fb ID</li><li>token - Fb session token</li></ul> | <ul><li>200 OK</li><li> 400 ERROR: Missing Parameter</li><li>401 ERROR: Aouth Failed</li><li>402 ERROR: Invalid ID</li></ul> | attender-mobile.appspot.com/login?id=123123145&token=12e12swe2e |
