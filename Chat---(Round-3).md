@@ -21,14 +21,13 @@
 
 ### Task Status
 ###### Tasks table for this round:
-  [Tasks table](https://github.com/denbedilov/ATTENDER/milestones/Iter-2%20-%20Attendings)
+  [Tasks table](https://github.com/denbedilov/ATTENDER/milestones/Iter-3-Chat%20)
 
   [Visual tasks board ] (https://huboard.com/denbedilov/ATTENDER#/)
 
 ###### Screenshots of the visual task board at the beginning of rotation:
-[LINK](http://upng.co.il/uploads/d93a1160018ad811c23b2b52b0568fb1.jpg)
+[LINK](http://upng.co.il/uploads/ce373f96c2f1e70255582b8b1ebdef47.jpg)
 ###### Screenshots of the visual task board at the end of rotation:
-[DONE](http://upng.co.il/uploads/f0d14cf5595bf1611a7f6b371c46f8f8.jpg)
 
 ###Diagrams required for this round
 [Class Diagram](https://github.com/denbedilov/ATTENDER/wiki/Class-Diagram-and-CRC-Cards)
@@ -42,13 +41,8 @@
 
 ###User Stories and testings
 In this round we will implement the following user stories, detailed on our [SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit) page:
-
-Use case - Facebook Friends
-
-US 6 - WHO’S ATTENDING?
-
+US 5 - Chat
 US 7 - Events Calendar
-
 
 
 | # |             User Story                |   Story completion test      |
