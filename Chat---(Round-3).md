@@ -41,14 +41,15 @@
 
 ###User Stories and testings
 In this round we will implement the following user stories, detailed on our [SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit) page:
+
 US 5 - Chat
+
 US 7 - Events Calendar
 
 
 | # |             User Story                |   Story completion test      |
 |---|---------------------------------------|------------------------------|
-| UC | Facebook Friends| To determine that this story completed the user will be able to see who from his FB friend is attending in event |
-| 6  | WHO’S ATTENDING?  | To determine that this story completed the user will be able to see which users of attender app will be attending the event |
+| 5  | Chat| To determine that this story completed the user will be able to choose event that he marked as "attend" and chat with all attendees
 | 7  | Events Calendar | To determine that this story completed the user will be able to see all the events he signed as attending in his calendar
 
 ###Summaries
