@@ -1,15 +1,12 @@
-#Goal 2 - Show Attendings (Round 2)
+#Goal 3 - Add chat and calendar (Round 3)
 ----
-
 ### Round Goals
 | Priority |           Goal            |           Details            |
 |----------|---------------------------|------------------------------|
-|    1     | FB login and save user details on server |    APP will implement FB login and send to server  details about the user e.g FB id |
-|    2     | Attend |  APP side will send user id and event id, so server could save in DB the connection between them |
-|    3     | Attendees | APP side would ask from server for all attendees for some event, and will show it in list| 
-|    4     | FB friends | APP side will pull from FB user's friend, and from server attendees and cross between them |
-|    5     | Calendar  | APP will present all events that user attending in calendar
-|    6     | Chat research | Server side will start collecting information about how implement the chat
+|    1     | Calendar |  Calendar will show all user's events (the event who marked as "attend" |
+|    2     | Google+ login | User will be able to login with google+ credentials |
+|    3     | Chat|User will be able to chat with all attendees to event that he marked as "attend"| 
+
 
 
 ### Team members for this round
