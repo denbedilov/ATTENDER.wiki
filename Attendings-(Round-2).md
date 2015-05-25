@@ -31,6 +31,7 @@
 ###### Screenshots of the visual task board at the beginning of rotation:
 [LINK](http://upng.co.il/uploads/d93a1160018ad811c23b2b52b0568fb1.jpg)
 ###### Screenshots of the visual task board at the end of rotation:
+[DONE](http://upng.co.il/uploads/f0d14cf5595bf1611a7f6b371c46f8f8.jpg)
 
 ###Diagrams required for this round
 [Class Diagram](https://github.com/denbedilov/ATTENDER/wiki/Class-Diagram-and-CRC-Cards)
