@@ -1,4 +1,4 @@
-#Goal 3 - Add chat and calendar (Round 3)
+#Goal 3 - Add authentication and calendar (Round 3)
 ----
 ### Round Goals
 | Priority |           Goal            |           Details            |
