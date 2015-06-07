@@ -60,5 +60,5 @@ US 7 - Events Calendar
 
 
 ######Round summary
-Here is explanation of what the server side did until now:
-[presentation](https://docs.google.com/presentation/d/1jDuZua4FkAtibhXzl4ZIHRj-Amy5OYg7gl04ZRY2SH4/edit?usp=sharing)
+So what was the server team was doing by now? Here you'll find all the answers:
+[presentation](https://docs.google.com/presentation/d/1u32yx0gj1OS-G7TMe-Jl0_pVZlJmtlU4yTS0ySa88u4/edit?usp=sharing)
