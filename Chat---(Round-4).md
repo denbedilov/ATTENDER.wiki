@@ -31,12 +31,13 @@
 ###User Stories and testings
 In this round we will implement the following user stories, detailed on our [SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit) page:
 US 5 - Chat
-
+US 1 - APP use
 
 | # |             User Story                |   Story completion test      |
 |---|---------------------------------------|------------------------------|
 | 5  | Chat| To determine that this story completed the user will be able to choose event that he marked as "attend" and chat with all attendees
-
+| 1 | APP use | To determine that this story completed the user will be able easily use the application and be justified with it |
+| 4 | Reliability | To determine that this story completed the user will be able to trust the information that application provide |    
 
 ###Summaries
 ######Meetings summaries and weekly summaries
