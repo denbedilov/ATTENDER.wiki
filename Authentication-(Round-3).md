@@ -60,5 +60,7 @@ US 7 - Events Calendar
 
 
 ######Round summary
+[Summary](https://docs.google.com/document/d/1rkklzI2ulJHEc8MdkQKppn0LKjmG74lbc-J478MBXcs/edit?usp=sharing) 
+
 So what was the server team was doing by now? Here you'll find all the answers:
 [presentation](https://docs.google.com/presentation/d/1u32yx0gj1OS-G7TMe-Jl0_pVZlJmtlU4yTS0ySa88u4/edit?usp=sharing)
