@@ -45,8 +45,6 @@
 ###User Stories and testings
 In this round we will implement the following user stories, detailed on our [SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit) page:
 
-US 5 - Chat
-
 US 7 - Events Calendar
 
 
