@@ -3,9 +3,11 @@
 ### Round Goals
 | Priority |           Goal            |           Details            |
 |----------|---------------------------|------------------------------|
-|    1     | Calendar |  Calendar will show all user's events (the event who marked as "attend" |
+|    1     | Calendar |  Calendar will show all user's events (the event that marked as "attend") |
 |    2     | Google+ login | User will be able to login with google+ credentials |
-|    3     | Chat|User will be able to chat with all attendees to event that he marked as "attend"| 
+|    3     | User registration | User will be able to register after inserting parameters: email, password, name, last name| 
+|    4     | User login | User will be able to login after inserting parameters: email, password |
+|    5     | Sources wrapper | User will get events from different sources around the internet without even knowing it! The purpose of source wrapper is provide back-end multiply search but the result is events in same format for all |  
 
 
 
@@ -49,7 +51,6 @@ US 7 - Events Calendar
 
 | # |             User Story                |   Story completion test      |
 |---|---------------------------------------|------------------------------|
-| 5  | Chat| To determine that this story completed the user will be able to choose event that he marked as "attend" and chat with all attendees
 | 7  | Events Calendar | To determine that this story completed the user will be able to see all the events he signed as attending in his calendar
 
 ###Summaries
