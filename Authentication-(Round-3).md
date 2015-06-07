@@ -7,7 +7,8 @@
 |    2     | Google+ login | User will be able to login with google+ credentials |
 |    3     | User registration | User will be able to register after inserting parameters: email, password, name, last name| 
 |    4     | User login | User will be able to login after inserting parameters: email, password |
-|    5     | Sources wrapper | User will get events from different sources around the internet without even knowing it! The purpose of source wrapper is provide back-end multiply search but the result is events in same format for all |  
+|    5     | Sources wrapper | User will get events from different sources around the internet without even knowing it! The purpose of source wrapper is provide back-end multiply search but the result is events in same format for all |
+|6| Landing Page | User that accidentally went to website of server will see information about the APP|   
 
 
 
