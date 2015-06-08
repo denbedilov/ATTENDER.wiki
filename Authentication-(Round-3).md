@@ -57,6 +57,8 @@ US 7 - Events Calendar
 [LINK](https://github.com/denbedilov/ATTENDER/wiki/SCRUM)
 
 ######Customer opinion
+[User Review - Part 1](http://www.docdroid.net/12tw2/app1-graphics.pdf.html)
+[User Review - Part 2](http://www.docdroid.net/12tw1/app2-graphics.pdf.html)
 
 
 ######Round summary
