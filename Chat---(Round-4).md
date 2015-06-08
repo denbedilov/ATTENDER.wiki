@@ -24,20 +24,25 @@
   [Visual tasks board ] (https://huboard.com/denbedilov/ATTENDER#/)
 
 ###### Screenshots of the visual task board at the beginning of rotation:
-[LINK](http://upng.co.il/uploads/ce373f96c2f1e70255582b8b1ebdef47.jpg)
+[START](http://upng.co.il/uploads/8da3f8d8c92060bb2bca8a4996631415.jpg)
 ###### Screenshots of the visual task board at the end of rotation:
 
 
 ###User Stories and testings
 In this round we will implement the following user stories, detailed on our [SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit) page:
-US 5 - Chat
+
 US 1 - APP use
+
+US 4 -Reliability
+
+US 5 - Chat
+
 
 | # |             User Story                |   Story completion test      |
 |---|---------------------------------------|------------------------------|
-| 5  | Chat| To determine that this story completed the user will be able to choose event that he marked as "attend" and chat with all attendees
 | 1 | APP use | To determine that this story completed the user will be able easily use the application and be justified with it |
-| 4 | Reliability | To determine that this story completed the user will be able to trust the information that application provide |    
+| 4 | Reliability | To determine that this story completed the user will be able to trust the information that application provide | 
+| 5  | Chat| To determine that this story completed the user will be able to choose event that he marked as "attend" and chat with all attendees   
 
 ###Summaries
 ######Meetings summaries and weekly summaries
