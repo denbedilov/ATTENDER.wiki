@@ -1,4 +1,4 @@
-#Goal 3 - Add chat and fix bugs (Round 4)
+#Goal 4 - Add chat and fix bugs (Round 4)
 ----
 ### Round Goals
 | Priority |           Goal            |           Details            |
