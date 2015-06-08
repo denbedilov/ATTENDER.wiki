@@ -29,8 +29,9 @@
   [Visual tasks board ] (https://huboard.com/denbedilov/ATTENDER#/)
 
 ###### Screenshots of the visual task board at the beginning of rotation:
-[LINK](http://upng.co.il/uploads/ce373f96c2f1e70255582b8b1ebdef47.jpg)
+[START](http://upng.co.il/uploads/ce373f96c2f1e70255582b8b1ebdef47.jpg)
 ###### Screenshots of the visual task board at the end of rotation:
+[END](http://upng.co.il/uploads/823eeca60f472f7cd3c3a181c3b5d3d4.jpg)
 
 ###Diagrams required for this round
 [Class Diagram](https://github.com/denbedilov/ATTENDER/wiki/Class-Diagram-and-CRC-Cards)
