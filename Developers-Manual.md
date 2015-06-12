@@ -50,9 +50,10 @@ The response will be a JSON containing the events.
 > * Netanya
 > * Modi'in
 
-####LOGIN Command - _**/login**_
->If you wish to log in to the service, you'll first need to get a Facebook ID
-
+####LOGIN Command -
+>**/login** - If you wish to log in to the service, you'll first need to get a Facebook ID
+>**/googlelogin** - if you wish to register using google account
+>**/useelogin** - create you account
 The format is:
 attender-mobile.appspot.com/login?id=[ID]&token=[Fb access token]
 
