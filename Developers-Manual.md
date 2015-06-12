@@ -50,34 +50,6 @@ The response will be a JSON containing the events.
 > * Netanya
 > * Modi'in
 
-####LOGIN Command -
->**/login** - If you wish to log in to the service, you'll first need to get a Facebook ID
->**/googlelogin** - if you wish to register using google account
->**/useelogin** - create you account
-The format is:
-attender-mobile.appspot.com/login?id=[ID]&token=[Fb access token]
-
-####ATTEND - _**/attend**_
->To mark event as attended use this
-
-The format is:
-attender-mobile.appspot.com/attend?token=[Fb access token]&eventid=[EVENT_ID]
-
-####get ATTENDEES list - _**/attendees**_
->Get all attendees list of a selected event
-
-The format is:
-attender-mobile.appspot.com/attendees?eventid=[EVENT_ID]&token=[Fb access token]
-
-The server response will be an User Full Names list in JSON format. FB friends of the user will get fbf="true"
-
-####Calendar 
->Get attended events for user
-
-The format is:
-attender-mobile.appspot.com/calendar?token=[Fb access token]
-
-The server response will be an list of all events that user attend in JSON format
 
 ###Summary of all API options
 | Action| Description | Page | Parameters | Server Response | Example |
