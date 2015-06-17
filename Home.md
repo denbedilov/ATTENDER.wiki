@@ -1,6 +1,6 @@
 ![ATTENDER logo] (http://upng.co.il/uploads/c084432472f865031d251430cb09504c.png)
 
-[Download](https://www.dropbox.com/s/74behm01kammqp4/app-debug.apk?dl=0)
+[Download](https://drive.google.com/file/d/0B9dQmzxyVRURMUstZkc1aUZJLVE/view?usp=sharing)
 
 # ABOUT
 ATTENDER  is a mobile platform which achieves to make networking more reachable and easy, simply by taking on the hard work of finding the meetings and events for the client-by his interests- Which leaves him only to attend. 
