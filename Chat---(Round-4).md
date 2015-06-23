@@ -26,7 +26,7 @@
 ###### Screenshots of the visual task board at the beginning of rotation:
 [START](http://upng.co.il/uploads/8da3f8d8c92060bb2bca8a4996631415.jpg)
 ###### Screenshots of the visual task board at the end of rotation:
-
+[END](http://upng.co.il/uploads/306095104edbf8aad5f81794a09d2e65.jpg)
 
 ###User Stories and testings
 In this round we will implement the following user stories, detailed on our [SRS](https://docs.google.com/document/d/1Nb8qIyNllFHEUo6v4j27-h6mLMIhX9EyRbs_Bel3VG0/edit) page:
