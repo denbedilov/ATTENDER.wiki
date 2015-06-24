@@ -23,6 +23,15 @@ The app will feature :
 * Event details screen
 * Chat room with all the attendees
 
+###User Types
+<ul>
+<li><b>Guest Mode</b> - Only able to see events</li>
+<li><b>Signed In User</b> - able to perform any action in the app
+<ul>
+<li><b><i>Facebook</i></b> - can also see friends in events</li>
+<li><b><i>Google</i></b></li>
+<li><b><i>Registered User</i></b></li></ul>
+</ul>
 In addition, you will be able to see which on of your Facebook friends is coming to the event.
 
 #How To
