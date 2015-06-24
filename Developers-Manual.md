@@ -111,7 +111,7 @@ Full tree view will be added shortly...
 * Copy the app directory to you Android Studio project folder.
 * Import the project to Android Studio
 * Build with Android Studio
-
+* The Android application compatible with Android 4.2.2 and above
 ###Testing
 Testing will be done with Android Studio's Emulator for now.
 
