@@ -3,7 +3,7 @@
 
 ## Wiki updates:
 <ul>
- <li> [[Home page| https://github.com/denbedilov/ATTENDER/wiki]] - for easier navigation </li>
+ <li> [[Home Page| https://github.com/denbedilov/ATTENDER/wiki]] - for easier navigation </li>
  <li> [[Version Control| https://github.com/denbedilov/ATTENDER/wiki/Version-Control]] - for versions tracking</li>
  <li> [[User Manual | https://github.com/denbedilov/ATTENDER/wiki/User-Manual ]] - reliability and errors table</li>
  <li> [[Developers Manual | https://github.com/denbedilov/ATTENDER/wiki/Developers-Manual ]]- information for developers</li>
