@@ -17,10 +17,11 @@ Attender will help you to find the right conference or event!
 
 ###Product Description 
 Attender is an Android based app.
-The app will feature :
-* Attended event calendar
-* Event search
-* Event details screen
+The application will feature :
+* Attended events calendar
+* Events search
+* Events details screens
+* Events attendees list
 * Chat room with all the attendees
 
 ###User Types
