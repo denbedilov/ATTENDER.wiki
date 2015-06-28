@@ -10,7 +10,7 @@
 </ul>
 
 ## Summary
-Team values, Iteration discussion and Dealing with difficulties: 
+Team values, Iteration discussion and Dealing with difficulties 
 [summary] (https://docs.google.com/document/d/1DSX_ORVuXIfSCKI5ut0kgl3cjAtD3Tw7dkFFc8ZU-zM/edit)
 ## Final Presentation
 [Presentation] (https://app.emaze.com/editor/@ALZZTFQQ) 
