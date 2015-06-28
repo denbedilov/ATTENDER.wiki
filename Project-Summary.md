@@ -1,11 +1,13 @@
 ## Last Iteration Summary: 
 [[Chat (Round 4)| https://github.com/denbedilov/ATTENDER/wiki/Chat---(Round-4)]]
 
-## Update wiki pages:
- <li> Home page for easier navigation </li>
- <li> </li>
- <li> </li>
- <li> </li>
+## Wiki updates:
+<ul>
+ <li> [[Home page| https://github.com/denbedilov/ATTENDER/wiki]] - for easier navigation </li>
+ <li> [[Version Control| https://github.com/denbedilov/ATTENDER/wiki/Version-Control]] - for versions tracking</li>
+ <li> User Manual - reliability and errors table </li>
+ <li> Developers Manual - information for developers</li>
+</ul>
 
 ## Summary
 Team values, Iteration discussion and Dealing with difficulties: 
