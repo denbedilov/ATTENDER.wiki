@@ -52,3 +52,4 @@ US 5 - Chat
 
 
 ######Round summary
+[summary](https://docs.google.com/document/d/1vlspbiy4XdLc3hNNTmYKcwXLngN_k3Kt8FH7VxkOr60/edit?usp=sharing)
