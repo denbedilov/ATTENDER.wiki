@@ -32,7 +32,7 @@ The app will feature :
 <li><b><i>Google</i></b></li>
 <li><b><i>Registered User</i></b></li></ul>
 </ul>
-In addition, you will be able to see which on of your Facebook friends is coming to the event.
+**In addition, logged in users will be able to see people that coming to the event.**
 
 #How To
 
@@ -51,6 +51,19 @@ Search for Attender, and install it as any other app.
 When taping an event name you will open a new screen containing all the details about the event.
 In this screen you can attend to the event, see a list of friends coming, and open a chat room with all of the attendees.
 
+##Reliability
+| Application Activity | Error | Information |
+| --- | --- | --- |
+| User Login | User Not Exist | The Server will return an error that user is not exist, which result in an error in the app |
+| User Registration | Non English Language | The user is allows to use only English and symbols |
+| User Registration | White Spaces | If user has entered a whitespace in any field, an error will occur |
+| User Registration | Email Validation | The Application will throw an error if the email not follows the mail convention |
+| User Registration | Password Regulation | The Password needs to be at least 6 characters |
+| User Registration | Password Confirmation | The Application will throw an error if the passwords are different | 
+| Main Page | Back Key | If the User has Logged in using any service, back key will not exit the page | 
+| Loading Data | Cancel | Whenever the application pulls data from the server, the user can disable the load by pressing cancel key |
+| User Data | Privacy | No user data is exposed, and all the data use HTTPS protocol |
+| Return to App | Data Lost | the data is auto saved when the app in background and restores when the app is back to foreground |
 
 ##Notice
 This app require registration by email or with Facebook!
