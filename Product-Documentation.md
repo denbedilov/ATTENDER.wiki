@@ -21,9 +21,4 @@
 
 * results list [List View]
 
-# Development History
-|**version**|**stage**|**added**|**APK**|
-|---|---|---|---|
-|V1.1|round 2|19/05/15||
-|V2.0|round 2|27/05/15|[APK V2.2](https://github.com/denbedilov/ATTENDER/blob/master/Releases/Attender_V2.0.apk?raw=true)|
 
