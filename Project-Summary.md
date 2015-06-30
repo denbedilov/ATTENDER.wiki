@@ -16,4 +16,4 @@ Team values, Iteration discussion and Dealing with difficulties
 [Presentation] (https://app.emaze.com/editor/@ALZZTFQQ) 
 
 ##Product Video
-[Video](https://drive.google.com/file/d/0B2x12GlnCNgZcDRGLWJLVndNTEE/view)
+[Video]()
