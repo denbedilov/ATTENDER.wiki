@@ -14,3 +14,6 @@ Team values, Iteration discussion and Dealing with difficulties
 [summary] (https://docs.google.com/document/d/1DSX_ORVuXIfSCKI5ut0kgl3cjAtD3Tw7dkFFc8ZU-zM/edit)
 ## Final Presentation
 [Presentation] (https://app.emaze.com/editor/@ALZZTFQQ) 
+
+##Product Video
+[Video](https://drive.google.com/file/d/0B2x12GlnCNgZcDRGLWJLVndNTEE/view)
